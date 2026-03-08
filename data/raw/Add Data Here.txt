@@ -1,0 +1,4 @@
+Add Training data either into this file
+or just into the /data/raw/ folder.
+
+If you add data to the folder and dont use this file, I suggest deleting it as it might interfere with results.
